@@ -5,7 +5,7 @@ go 1.26.5
 require (
 	github.com/apache/arrow-go/v18 v18.9.0
 	github.com/apache/iceberg-go v0.8.0
-	gocloud.dev v0.50.0
+	gocloud.dev v0.51.0
 )
 
 require (
